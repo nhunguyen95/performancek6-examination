@@ -1,0 +1,26 @@
+{
+  "_note": "Slug theo dữ liệu mẫu (sample data) của NopCommerce 4.90.3 (đã kiểm tra 14/12/2026). 'products' chỉ gồm sản phẩm đơn giản, thêm vào giỏ không cần chọn thuộc tính (đã loại 'Build your own computer' và 'Apple MacBook Pro' vì cần thuộc tính hoặc có số lượng tối thiểu). 'categories' chỉ gồm danh mục có sản phẩm trực tiếp (bỏ danh mục cha computers, electronics, apparel vì trang của chúng chỉ hiện danh mục con). Nếu bản cài của bạn khác thì sửa danh sách này.",
+  "categories": [
+    "desktops",
+    "notebooks",
+    "software",
+    "camera-photo",
+    "cell-phones",
+    "clothing",
+    "books",
+    "jewelry"
+  ],
+  "products": [
+    "asus-laptop",
+    "hp-spectre-xt-pro-ultrabook",
+    "lenovo-thinkpad-carbon-laptop",
+    "samsung-premium-ultrabook",
+    "digital-storm-vanquish-custom-performance-pc",
+    "lenovo-ideacentre",
+    "htc-smartphone",
+    "nokia-lumia-1020",
+    "fahrenheit-451-by-ray-bradbury",
+    "pride-and-prejudice",
+    "first-prize-pies"
+  ]
+}

@@ -1,0 +1,177 @@
+
+> performance-k6@1.0.0 exam02:quickpizza
+> k6 run --out web-dashboard=export=reports/final-exam-02-quickpizza-dashboard.html -e ENV=quickpizza -e PROFILE=final -e TEST_NAME=final-exam-02-quickpizza tests/final-exam-02/final-exam-02-quickpizza.test.js
+
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: tests/final-exam-02/final-exam-02-quickpizza.test.js
+ web dashboard: http://127.0.0.1:5665
+        output: -
+
+     scenarios: (100.00%) 2 scenarios, 15 max VUs, 1m30s max duration (incl. graceful stop):
+              * login_create_logout: 5.00 iterations/s for 30s (maxVUs: 10, exec: loginCreateLogoutScenario, gracefulStop: 30s)
+              * register: 5 iterations shared among 5 VUs (maxDuration: 1m0s, exec: registerScenario, gracefulStop: 30s)
+
+
+running (0m01.0s), 05/15 VUs, 5 complete and 0 interrupted iterations
+login_create_logout   [   3% ] 05/10 VUs  01.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m02.0s), 08/15 VUs, 7 complete and 0 interrupted iterations
+login_create_logout   [   7% ] 08/10 VUs  02.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m03.0s), 08/15 VUs, 12 complete and 0 interrupted iterations
+login_create_logout   [  10% ] 08/10 VUs  03.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m04.0s), 07/15 VUs, 18 complete and 0 interrupted iterations
+login_create_logout   [  13% ] 07/10 VUs  04.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m05.0s), 07/15 VUs, 23 complete and 0 interrupted iterations
+login_create_logout   [  17% ] 07/10 VUs  05.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m06.0s), 04/15 VUs, 31 complete and 0 interrupted iterations
+login_create_logout   [  20% ] 04/10 VUs  06.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m07.0s), 06/15 VUs, 34 complete and 0 interrupted iterations
+login_create_logout   [  23% ] 06/10 VUs  07.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m08.0s), 06/15 VUs, 39 complete and 0 interrupted iterations
+login_create_logout   [  27% ] 06/10 VUs  08.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m09.0s), 04/15 VUs, 46 complete and 0 interrupted iterations
+login_create_logout   [  30% ] 04/10 VUs  09.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m10.0s), 06/15 VUs, 49 complete and 0 interrupted iterations
+login_create_logout   [  33% ] 06/10 VUs  10.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m11.0s), 05/15 VUs, 55 complete and 0 interrupted iterations
+login_create_logout   [  37% ] 05/10 VUs  11.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m12.0s), 06/15 VUs, 59 complete and 0 interrupted iterations
+login_create_logout   [  40% ] 06/10 VUs  12.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m13.0s), 04/15 VUs, 66 complete and 0 interrupted iterations
+login_create_logout   [  43% ] 04/10 VUs  13.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m14.0s), 04/15 VUs, 71 complete and 0 interrupted iterations
+login_create_logout   [  47% ] 04/10 VUs  14.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m15.0s), 04/15 VUs, 76 complete and 0 interrupted iterations
+login_create_logout   [  50% ] 04/10 VUs  15.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m16.0s), 05/15 VUs, 80 complete and 0 interrupted iterations
+login_create_logout   [  53% ] 05/10 VUs  16.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m17.0s), 04/15 VUs, 86 complete and 0 interrupted iterations
+login_create_logout   [  57% ] 04/10 VUs  17.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m18.0s), 05/15 VUs, 90 complete and 0 interrupted iterations
+login_create_logout   [  60% ] 05/10 VUs  18.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m19.0s), 04/15 VUs, 96 complete and 0 interrupted iterations
+login_create_logout   [  63% ] 04/10 VUs  19.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m20.0s), 05/15 VUs, 100 complete and 0 interrupted iterations
+login_create_logout   [  67% ] 05/10 VUs  20.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m21.0s), 06/15 VUs, 104 complete and 0 interrupted iterations
+login_create_logout   [  70% ] 06/10 VUs  21.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m22.0s), 05/15 VUs, 110 complete and 0 interrupted iterations
+login_create_logout   [  73% ] 05/10 VUs  22.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m23.0s), 04/15 VUs, 116 complete and 0 interrupted iterations
+login_create_logout   [  77% ] 04/10 VUs  23.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m24.0s), 05/15 VUs, 120 complete and 0 interrupted iterations
+login_create_logout   [  80% ] 05/10 VUs  24.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m25.0s), 04/15 VUs, 126 complete and 0 interrupted iterations
+login_create_logout   [  83% ] 04/10 VUs  25.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m26.0s), 04/15 VUs, 131 complete and 0 interrupted iterations
+login_create_logout   [  87% ] 04/10 VUs  26.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m27.0s), 05/15 VUs, 135 complete and 0 interrupted iterations
+login_create_logout   [  90% ] 05/10 VUs  27.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m28.0s), 04/15 VUs, 141 complete and 0 interrupted iterations
+login_create_logout   [  93% ] 04/10 VUs  28.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m29.0s), 04/15 VUs, 146 complete and 0 interrupted iterations
+login_create_logout   [  97% ] 04/10 VUs  29.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+
+running (0m30.0s), 04/15 VUs, 151 complete and 0 interrupted iterations
+login_create_logout   [ 100% ] 04/10 VUs  30.0s/30s     5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters
+[32m     ✓ REG status 201[0m
+[32m     ✓ REG username returned[0m
+[32m     ✓ LOGIN status 200[0m
+[32m     ✓ LOGIN token received[0m
+[32m     ✓ CREATE status 201[0m
+[32m     ✓ CREATE record has id[0m
+[32m     ✓ CREATE stars saved[0m
+[32m     ✓ LOGOUT status 200[0m
+
+   [32m✓[0m checks[2m...........................................:[0m [36m100.00%[0m [36;2m✓ 910[0m      [36;2m✗ 0[0m   
+     [32m✓[0m { scenario:register }[2m..........................:[0m [36m100.00%[0m [36;2m✓ 10[0m       [36;2m✗ 0[0m   
+     data_received[2m....................................:[0m [36m336 kB[0m  [36;2m11 kB/s[0m
+     data_sent[2m........................................:[0m [36m169 kB[0m  [36;2m5.5 kB/s[0m
+   [32m✓[0m dropped_iterations[2m...............................:[0m [36m0[0m       [36;2m0/s[0m
+     http_req_blocked[2m.................................:[0m avg=[36m15.15ms[0m  min=[36m0s[0m       med=[36m0s[0m       max=[36m574.68ms[0m p(90)=[36m0s[0m       p(95)=[36m0s[0m       p(99)=[36m556.86ms[0m
+     http_req_connecting[2m..............................:[0m avg=[36m7.27ms[0m   min=[36m0s[0m       med=[36m0s[0m       max=[36m278.67ms[0m p(90)=[36m0s[0m       p(95)=[36m0s[0m       p(99)=[36m264.02ms[0m
+     http_req_duration[2m................................:[0m avg=[36m292.97ms[0m min=[36m226.45ms[0m med=[36m280.32ms[0m max=[36m645.88ms[0m p(90)=[36m339.92ms[0m p(95)=[36m346.03ms[0m p(99)=[36m367.97ms[0m
+       { expected_response:true }[2m.....................:[0m avg=[36m292.97ms[0m min=[36m226.45ms[0m med=[36m280.32ms[0m max=[36m645.88ms[0m p(90)=[36m339.92ms[0m p(95)=[36m346.03ms[0m p(99)=[36m367.97ms[0m
+     [32m✓[0m { scenario:login_create_logout,flow:create }[2m...:[0m avg=[36m277.11ms[0m min=[36m237.55ms[0m med=[36m277.3ms[0m  max=[36m307.57ms[0m p(90)=[36m293.8ms[0m  p(95)=[36m297.81ms[0m p(99)=[36m303.86ms[0m
+     [32m✓[0m { scenario:login_create_logout,flow:login }[2m....:[0m avg=[36m318.33ms[0m min=[36m244.1ms[0m  med=[36m326.74ms[0m max=[36m645.88ms[0m p(90)=[36m346.2ms[0m  p(95)=[36m353.42ms[0m p(99)=[36m371.3ms[0m 
+     [32m✓[0m { scenario:login_create_logout,flow:logout }[2m...:[0m avg=[36m262.56ms[0m min=[36m226.45ms[0m med=[36m261.68ms[0m max=[36m282.29ms[0m p(90)=[36m275.66ms[0m p(95)=[36m280.16ms[0m p(99)=[36m281.04ms[0m
+     [32m✓[0m { scenario:register }[2m..........................:[0m avg=[36m362.14ms[0m min=[36m322.56ms[0m med=[36m345.8ms[0m  max=[36m417.92ms[0m p(90)=[36m410.96ms[0m p(95)=[36m414.44ms[0m p(99)=[36m417.22ms[0m
+   [32m✓[0m http_req_failed[2m..................................:[0m [36m0.00%[0m   [36;2m✓ 0[0m        [36;2m✗ 539[0m 
+     http_req_receiving[2m...............................:[0m avg=[36m648.54µs[0m min=[36m0s[0m       med=[36m0s[0m       max=[36m9.54ms[0m   p(90)=[36m1.89ms[0m   p(95)=[36m4.06ms[0m   p(99)=[36m7.63ms[0m  
+     http_req_sending[2m.................................:[0m avg=[36m285.4µs[0m  min=[36m0s[0m       med=[36m0s[0m       max=[36m8.37ms[0m   p(90)=[36m645.93µs[0m p(95)=[36m746.68µs[0m p(99)=[36m1.07ms[0m  
+     http_req_tls_handshaking[2m.........................:[0m avg=[36m7.44ms[0m   min=[36m0s[0m       med=[36m0s[0m       max=[36m283.56ms[0m p(90)=[36m0s[0m       p(95)=[36m0s[0m       p(99)=[36m270.2ms[0m 
+     http_req_waiting[2m.................................:[0m avg=[36m292.04ms[0m min=[36m226.45ms[0m med=[36m279.82ms[0m max=[36m642.62ms[0m p(90)=[36m339.07ms[0m p(95)=[36m345.48ms[0m p(99)=[36m367.22ms[0m
+     http_reqs[2m........................................:[0m [36m539[0m     [36;2m17.58414/s[0m
+     iteration_duration[2m...............................:[0m avg=[36m1.07s[0m    min=[36m780.84ms[0m med=[36m895.36ms[0m max=[36m1.84s[0m    p(90)=[36m1.52s[0m    p(95)=[36m1.71s[0m    p(99)=[36m1.81s[0m   
+     iterations[2m.......................................:[0m [36m155[0m     [36;2m5.056664/s[0m
+     [32m✓[0m { scenario:register }[2m..........................:[0m [36m5[0m       [36;2m0.163118/s[0m
+     vus[2m..............................................:[0m [36m4[0m       [36;2mmin=4[0m      [36;2mmax=8[0m 
+     vus_max[2m..........................................:[0m [36m15[0m      [36;2mmin=15[0m     [36;2mmax=15[0m
+running (0m30.7s), 00/15 VUs, 155 complete and 0 interrupted iterations
+login_create_logout ✓ [ 100% ] 00/10 VUs  30s           5.00 iters/s
+register            ✓ [ 100% ] 5 VUs      0m01.0s/1m0s  5/5 shared iters

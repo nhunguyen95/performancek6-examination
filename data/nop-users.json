@@ -1,0 +1,12 @@
+[
+  { "email": "k6.shopper01@example.com", "firstName": "Shopper", "lastName": "01" },
+  { "email": "k6.shopper02@example.com", "firstName": "Shopper", "lastName": "02" },
+  { "email": "k6.shopper03@example.com", "firstName": "Shopper", "lastName": "03" },
+  { "email": "k6.shopper04@example.com", "firstName": "Shopper", "lastName": "04" },
+  { "email": "k6.shopper05@example.com", "firstName": "Shopper", "lastName": "05" },
+  { "email": "k6.shopper06@example.com", "firstName": "Shopper", "lastName": "06" },
+  { "email": "k6.shopper07@example.com", "firstName": "Shopper", "lastName": "07" },
+  { "email": "k6.shopper08@example.com", "firstName": "Shopper", "lastName": "08" },
+  { "email": "k6.shopper09@example.com", "firstName": "Shopper", "lastName": "09" },
+  { "email": "k6.shopper10@example.com", "firstName": "Shopper", "lastName": "10" }
+]

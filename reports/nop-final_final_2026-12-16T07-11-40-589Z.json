@@ -1,0 +1,623 @@
+{
+  "options": {
+    "noColor": true,
+    "summaryTrendStats": [
+      "avg",
+      "min",
+      "med",
+      "max",
+      "p(90)",
+      "p(95)",
+      "p(99)"
+    ],
+    "summaryTimeUnit": ""
+  },
+  "state": {
+    "isStdOutTTY": false,
+    "isStdErrTTY": false,
+    "testRunDurationMs": 85785.582
+  },
+  "metrics": {
+    "http_req_receiving": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 3.856359999999994,
+        "p(99)": 7.465264000000013,
+        "avg": 1.060174582798459,
+        "min": 0,
+        "med": 0.5614,
+        "max": 25.9957,
+        "p(90)": 2.7953000000000006
+      }
+    },
+    "http_req_connecting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 0,
+        "med": 0,
+        "max": 1.6357,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0.5423,
+        "avg": 0.011505134788189987
+      }
+    },
+    "http_req_sending": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "avg": 0.0028849807445442874,
+        "min": 0,
+        "med": 0,
+        "max": 0.5957,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0
+      }
+    },
+    "data_received": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 27381197,
+        "rate": 319181.80609883834
+      }
+    },
+    "http_reqs": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "rate": 9.080780031311088,
+        "count": 779
+      }
+    },
+    "iteration_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(95)": 18818.422505,
+        "p(99)": 20257.545665999998,
+        "avg": 8188.038457692307,
+        "min": 3182.1699,
+        "med": 5221.2762,
+        "max": 21151.35,
+        "p(90)": 15812.8878
+      }
+    },
+    "http_req_duration{expected_response:true}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 5.9838,
+        "med": 49.2836,
+        "max": 796.5063,
+        "p(90)": 190.1377,
+        "p(95)": 220.05776999999998,
+        "p(99)": 510.7136480000002,
+        "avg": 97.32596097560975
+      }
+    },
+    "http_req_duration": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "max": 796.5063,
+        "p(90)": 190.1377,
+        "p(95)": 220.05776999999998,
+        "p(99)": 510.7136480000002,
+        "avg": 97.32596097560975,
+        "min": 5.9838,
+        "med": 49.2836
+      }
+    },
+    "nop_register_success": {
+      "values": {
+        "count": 80,
+        "rate": 0.9325576412129487
+      },
+      "type": "counter",
+      "contains": "default"
+    },
+    "iterations": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 130,
+        "rate": 1.5154061669710417
+      }
+    },
+    "group_duration": {
+      "values": {
+        "p(90)": 2103.53205,
+        "p(95)": 4074.584964999998,
+        "p(99)": 5273.344976999999,
+        "avg": 586.4392079365078,
+        "min": 18.9653,
+        "med": 133.1132,
+        "max": 5592.8169
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "http_req_duration{scenario:shopping,flow:browse}": {
+      "values": {
+        "med": 170.31835,
+        "max": 342.9176,
+        "p(90)": 212.22485000000003,
+        "p(95)": 225.884335,
+        "p(99)": 297.994367,
+        "avg": 176.12989803921565,
+        "min": 130.8544
+      },
+      "thresholds": {
+        "p(95)<1500": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time"
+    },
+    "data_sent": {
+      "type": "counter",
+      "contains": "data",
+      "values": {
+        "count": 598738,
+        "rate": 6979.471212306981
+      }
+    },
+    "vus_max": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "min": 15,
+        "max": 15,
+        "value": 15
+      }
+    },
+    "checks{scenario:register}": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "passes": 480,
+        "fails": 0,
+        "rate": 1
+      },
+      "thresholds": {
+        "rate>0.99": {
+          "ok": true
+        }
+      }
+    },
+    "checks": {
+      "thresholds": {
+        "rate>0.99": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "fails": 0,
+        "rate": 1,
+        "passes": 1472
+      }
+    },
+    "vus": {
+      "type": "gauge",
+      "contains": "default",
+      "values": {
+        "value": 1,
+        "min": 1,
+        "max": 15
+      }
+    },
+    "nop_iterations_with_cart": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 22,
+        "rate": 0.2564533513335609
+      }
+    },
+    "http_req_duration{scenario:shopping,flow:cart}": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "min": 100.8336,
+        "med": 127.8798,
+        "max": 796.5063,
+        "p(90)": 520.55132,
+        "p(95)": 568.2754600000001,
+        "p(99)": 698.4365399999999,
+        "avg": 256.0552692307692
+      },
+      "thresholds": {
+        "p(95)<2000": {
+          "ok": true
+        }
+      }
+    },
+    "iterations{scenario:shopping}": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 50,
+        "rate": 0.582848525758093
+      },
+      "thresholds": {
+        "count==50": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_blocked": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 0,
+        "max": 1.7162,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0.5423,
+        "avg": 0.015108087291399229,
+        "min": 0
+      }
+    },
+    "http_req_waiting": {
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "p(90)": 187.91672,
+        "p(95)": 217.68659999999986,
+        "p(99)": 510.57421200000016,
+        "avg": 96.26290141206681,
+        "min": 4.1382,
+        "med": 47.5771,
+        "max": 796.5063
+      }
+    },
+    "nop_add_to_cart_count": {
+      "type": "counter",
+      "contains": "default",
+      "values": {
+        "count": 43,
+        "rate": 0.50124973215196
+      }
+    },
+    "http_req_duration{scenario:register}": {
+      "contains": "time",
+      "values": {
+        "avg": 29.617785416666653,
+        "min": 11.2781,
+        "med": 26.49625,
+        "max": 88.6259,
+        "p(90)": 44.92069,
+        "p(95)": 49.45750499999996,
+        "p(99)": 64.33696899999997
+      },
+      "thresholds": {
+        "p(95)<2000": {
+          "ok": true
+        }
+      },
+      "type": "trend"
+    },
+    "http_req_tls_handshaking": {
+      "contains": "time",
+      "values": {
+        "avg": 0,
+        "min": 0,
+        "med": 0,
+        "max": 0,
+        "p(90)": 0,
+        "p(95)": 0,
+        "p(99)": 0
+      },
+      "type": "trend"
+    },
+    "http_req_failed": {
+      "type": "rate",
+      "contains": "default",
+      "values": {
+        "rate": 0,
+        "passes": 0,
+        "fails": 779
+      },
+      "thresholds": {
+        "rate<0.01": {
+          "ok": true
+        }
+      }
+    },
+    "http_req_duration{scenario:shopping,flow:login}": {
+      "thresholds": {
+        "p(95)<2000": {
+          "ok": true
+        }
+      },
+      "type": "trend",
+      "contains": "time",
+      "values": {
+        "med": 24.6047,
+        "max": 244.598,
+        "p(90)": 163.97896,
+        "p(95)": 189.67397999999994,
+        "p(99)": 206.63601699999998,
+        "avg": 62.58645120000001,
+        "min": 5.9838
+      }
+    },
+    "checks{scenario:shopping}": {
+      "values": {
+        "rate": 1,
+        "passes": 992,
+        "fails": 0
+      },
+      "thresholds": {
+        "rate>0.99": {
+          "ok": true
+        }
+      },
+      "type": "rate",
+      "contains": "default"
+    }
+  },
+  "root_group": {
+    "name": "",
+    "path": "",
+    "id": "d41d8cd98f00b204e9800998ecf8427e",
+    "groups": [
+      {
+        "name": "01. Open login page",
+        "path": "::01. Open login page",
+        "id": "12d096b32cd862eb454cd945c1d264a9",
+        "groups": [],
+        "checks": [
+          {
+            "id": "b2b44e6a27e7f5273f2cbe4fba558aa6",
+            "passes": 50,
+            "fails": 0,
+            "name": "LOG-01 login page status 200",
+            "path": "::01. Open login page::LOG-01 login page status 200"
+          },
+          {
+            "name": "LOG-01 login token found",
+            "path": "::01. Open login page::LOG-01 login token found",
+            "id": "38c63c45ca082446554e459ebacdb198",
+            "passes": 50,
+            "fails": 0
+          }
+        ]
+      },
+      {
+        "name": "02. Submit login",
+        "path": "::02. Submit login",
+        "id": "35b93df5bdae80999eb365493c31c38b",
+        "groups": [],
+        "checks": [
+          {
+            "id": "72e770b0195513448432d26677da2e92",
+            "passes": 50,
+            "fails": 0,
+            "name": "LOG-02 login status 200",
+            "path": "::02. Submit login::LOG-02 login status 200"
+          },
+          {
+            "fails": 0,
+            "name": "LOG-02 logged in (Log out link shown)",
+            "path": "::02. Submit login::LOG-02 logged in (Log out link shown)",
+            "id": "93191112316d2775490202c6885afe09",
+            "passes": 50
+          },
+          {
+            "fails": 0,
+            "name": "LOG-02 no login error",
+            "path": "::02. Submit login::LOG-02 no login error",
+            "id": "15ad222bff459884c6daaca9271819d1",
+            "passes": 50
+          }
+        ]
+      },
+      {
+        "name": "01. Open register page",
+        "path": "::01. Open register page",
+        "id": "97d0f3aa2cae5b9cde64e25ebefd8061",
+        "groups": [],
+        "checks": [
+          {
+            "name": "REG-01 register page status 200",
+            "path": "::01. Open register page::REG-01 register page status 200",
+            "id": "eaea1e0b87577e3e0b87c606096a8c4b",
+            "passes": 80,
+            "fails": 0
+          },
+          {
+            "id": "3d0f2d9a9d67196fbee16655cdc12c7f",
+            "passes": 80,
+            "fails": 0,
+            "name": "REG-01 register token found",
+            "path": "::01. Open register page::REG-01 register token found"
+          }
+        ]
+      },
+      {
+        "groups": [],
+        "checks": [
+          {
+            "name": "BRW-01 home status 200",
+            "path": "::03. Browse home page::BRW-01 home status 200",
+            "id": "2dd60c0463c5ee40489e2f6657be5936",
+            "passes": 50,
+            "fails": 0
+          },
+          {
+            "id": "135f8de371e7c61560788bf5b64e506b",
+            "passes": 50,
+            "fails": 0,
+            "name": "BRW-01 home has products",
+            "path": "::03. Browse home page::BRW-01 home has products"
+          }
+        ],
+        "name": "03. Browse home page",
+        "path": "::03. Browse home page",
+        "id": "797092b38b9ad44a2f7db6e9157ff52d"
+      },
+      {
+        "name": "02. Submit register",
+        "path": "::02. Submit register",
+        "id": "e4e74aef0bda6f62c5e799b8ed30a205",
+        "groups": [],
+        "checks": [
+          {
+            "name": "REG-02 register status 200",
+            "path": "::02. Submit register::REG-02 register status 200",
+            "id": "65bb02aff0292c317be4154ef68487aa",
+            "passes": 80,
+            "fails": 0
+          },
+          {
+            "name": "REG-02 redirected to /registerresult",
+            "path": "::02. Submit register::REG-02 redirected to /registerresult",
+            "id": "02dec3141ab0aa67262cc3a3858e2b6d",
+            "passes": 80,
+            "fails": 0
+          },
+          {
+            "path": "::02. Submit register::REG-02 registration completed",
+            "id": "f5f849928c6cc4a064547b38703bfd84",
+            "passes": 80,
+            "fails": 0,
+            "name": "REG-02 registration completed"
+          },
+          {
+            "fails": 0,
+            "name": "REG-03 email not duplicated",
+            "path": "::02. Submit register::REG-03 email not duplicated",
+            "id": "96a9dfe717acf5a8da64a1e4ee97d108",
+            "passes": 80
+          }
+        ]
+      },
+      {
+        "name": "04. Browse category",
+        "path": "::04. Browse category",
+        "id": "ac3e96879bbab4f0aefed69ccc639551",
+        "groups": [],
+        "checks": [
+          {
+            "name": "BRW-02 category status 200",
+            "path": "::04. Browse category::BRW-02 category status 200",
+            "id": "32cdaaa8bb3ccbe7dbbf8fbb0d9f679d",
+            "passes": 50,
+            "fails": 0
+          },
+          {
+            "passes": 50,
+            "fails": 0,
+            "name": "BRW-02 category has products",
+            "path": "::04. Browse category::BRW-02 category has products",
+            "id": "16ffc66f776b33a7f2d3bedcd232c578"
+          }
+        ]
+      },
+      {
+        "checks": [
+          {
+            "name": "BRW-03 product status 200",
+            "path": "::05. View product details::BRW-03 product status 200",
+            "id": "838de683d7b369df5e26d3b11abb4ff0",
+            "passes": 104,
+            "fails": 0
+          },
+          {
+            "id": "b031f3a8e179dd5535523ed0d0b47002",
+            "passes": 104,
+            "fails": 0,
+            "name": "BRW-03 productId found",
+            "path": "::05. View product details::BRW-03 productId found"
+          },
+          {
+            "name": "BRW-03 add-to-cart token found",
+            "path": "::05. View product details::BRW-03 add-to-cart token found",
+            "id": "74b46a776cdc80cd1717f8755c040e8f",
+            "passes": 104,
+            "fails": 0
+          }
+        ],
+        "name": "05. View product details",
+        "path": "::05. View product details",
+        "id": "e4bd2fa06bdbd3966a9c2fbde453c38c",
+        "groups": []
+      },
+      {
+        "name": "06. Add to cart",
+        "path": "::06. Add to cart",
+        "id": "0f4d2b56391ef5805fb767255eeb6a63",
+        "groups": [],
+        "checks": [
+          {
+            "fails": 0,
+            "name": "CART-01 add-to-cart status 200",
+            "path": "::06. Add to cart::CART-01 add-to-cart status 200",
+            "id": "5d194da13591f03053283e11ed31b708",
+            "passes": 43
+          },
+          {
+            "name": "CART-01 add-to-cart success=true",
+            "path": "::06. Add to cart::CART-01 add-to-cart success=true",
+            "id": "5d8f29340fd4aba86545147846373afc",
+            "passes": 43,
+            "fails": 0
+          }
+        ]
+      },
+      {
+        "checks": [
+          {
+            "name": "LOG-04 logout status 200",
+            "path": "::08. Logout::LOG-04 logout status 200",
+            "id": "9e23c4287f1bdf4916491e8275893402",
+            "passes": 50,
+            "fails": 0
+          },
+          {
+            "name": "LOG-04 logged out (Log in link shown)",
+            "path": "::08. Logout::LOG-04 logged out (Log in link shown)",
+            "id": "f29428dec7140e9cccc26872cd5eafa4",
+            "passes": 50,
+            "fails": 0
+          }
+        ],
+        "name": "08. Logout",
+        "path": "::08. Logout",
+        "id": "b24e420887634cbbeed8175297875d1d",
+        "groups": []
+      },
+      {
+        "name": "07. View cart",
+        "path": "::07. View cart",
+        "id": "0adcd217dd81b49f52132b90c9159c0f",
+        "groups": [],
+        "checks": [
+          {
+            "name": "CART-02 cart status 200",
+            "path": "::07. View cart::CART-02 cart status 200",
+            "id": "8a6d96dd5174d0007415ba4ba1d3231f",
+            "passes": 22,
+            "fails": 0
+          },
+          {
+            "name": "CART-02 cart is not empty",
+            "path": "::07. View cart::CART-02 cart is not empty",
+            "id": "dae30a03a538f619d830e2c43352364e",
+            "passes": 22,
+            "fails": 0
+          }
+        ]
+      }
+    ],
+    "checks": []
+  }
+}

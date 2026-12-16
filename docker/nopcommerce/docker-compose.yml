@@ -1,0 +1,34 @@
+# NopCommerce + PostgreSQL chạy local để làm performance test.
+# Khởi động:  docker compose -f docker/nopcommerce/docker-compose.yml up -d
+# Mở:         http://localhost:5000  (lần đầu sẽ vào trang cài đặt /install)
+# Tạm dừng:   docker compose -f docker/nopcommerce/docker-compose.yml stop   (giữ dữ liệu)
+# Xóa hết:    docker compose -f docker/nopcommerce/docker-compose.yml down -v
+#
+# Phiên bản image: đổi bằng biến NOP_TAG, xem tag ở https://hub.docker.com/r/nopcommerceteam/nopcommerce/tags
+
+services:
+  nopcommerce:
+    image: nopcommerceteam/nopcommerce:${NOP_TAG:-4.90.3}
+    container_name: nopcommerce
+    depends_on:
+      - postgres
+    environment:
+      # Ép app lắng nghe cổng 80 trong container, không phụ thuộc mặc định của image
+      ASPNETCORE_URLS: http://+:80
+      ASPNETCORE_ENVIRONMENT: Production
+    ports:
+      - "5000:80"
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16
+    container_name: nopcommerce-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: nopCommerce_db_pass
+    volumes:
+      - nop_db:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  nop_db:

@@ -1,0 +1,5 @@
+[
+  { "username": "user01", "token": "abcdef0123456789" },
+  { "username": "user02", "token": "abcdef0123456789" },
+  { "username": "user03", "token": "abcdef0123456789" }
+]

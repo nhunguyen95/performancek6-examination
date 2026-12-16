@@ -1,0 +1,26 @@
+{
+  "name": "performance-k6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Performance testing with Grafana k6",
+  "scripts": {
+    "test:smoke": "k6 run -e ENV=dev -e PROFILE=smoke -e TEST_NAME=sample tests/sample/sample.test.js",
+    "test:load": "k6 run -e ENV=dev -e PROFILE=load -e TEST_NAME=sample tests/sample/sample.test.js",
+    "test:stress": "k6 run -e ENV=dev -e PROFILE=stress -e TEST_NAME=sample tests/sample/sample.test.js",
+    "test:spike": "k6 run -e ENV=dev -e PROFILE=spike -e TEST_NAME=sample tests/sample/sample.test.js",
+    "test:soak": "k6 run -e ENV=dev -e PROFILE=soak -e TEST_NAME=sample tests/sample/sample.test.js",
+    "test:dashboard": "k6 run --out web-dashboard=export=reports/dashboard.html -e ENV=dev -e PROFILE=smoke -e TEST_NAME=sample tests/sample/sample.test.js",
+    "nop:register": "k6 run -e ENV=local -e PROFILE=final -e TEST_NAME=nop-register tests/final-exam-01-nopcommerce/register.test.js",
+    "nop:shopping": "k6 run -e ENV=local -e PROFILE=final -e TEST_NAME=nop-shopping tests/final-exam-01-nopcommerce/shopping.test.js",
+    "nop:final": "k6 run -e ENV=local -e PROFILE=final -e TEST_NAME=nop-final tests/final-exam-01-nopcommerce/final-exam-01.test.js",
+    "nop:final:dashboard": "k6 run --out web-dashboard=export=reports/nop-final-dashboard.html -e ENV=local -e PROFILE=final -e TEST_NAME=nop-final tests/final-exam-01-nopcommerce/final-exam-01.test.js",
+    "mock:nop": "node tools/mock-nopcommerce.mjs",
+    "demo:mock": "k6 run --out web-dashboard=open=true,export=reports/nop-mock-dashboard.html -e ENV=mock -e PROFILE=mock -e TEST_NAME=nop-mock tests/final-exam-01-nopcommerce/final-exam-01.test.js",
+    "demo:browser": "set K6_BROWSER_HEADLESS=false&& k6 run -e ENV=mock tests/final-exam-01-nopcommerce/browser-demo.test.js",
+    "nop:browser": "set K6_BROWSER_HEADLESS=false&& k6 run -e ENV=local tests/final-exam-01-nopcommerce/browser-demo.test.js",
+    "exam02:quickpizza": "k6 run --out web-dashboard=export=reports/final-exam-02-quickpizza-dashboard.html -e ENV=quickpizza -e PROFILE=final -e TEST_NAME=final-exam-02-quickpizza tests/final-exam-02/final-exam-02-quickpizza.test.js",
+    "mock:testapi": "node tools/mock-test-api.mjs",
+    "exam02:crocodile": "k6 run -e ENV=testapi-mock -e PROFILE=mock -e TEST_NAME=final-exam-02-crocodile tests/final-exam-02/final-exam-02-crocodile.test.js",
+    "inspect":"k6 inspect tests/sample/sample.test.js"
+  }
+}
