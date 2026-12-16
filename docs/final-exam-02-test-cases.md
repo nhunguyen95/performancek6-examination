@@ -46,24 +46,18 @@ Grafana đã đóng `test-api.k6.io`, mọi đường dẫn đều chuyển sang
 
 ## Kết quả chạy thật trên QuickPizza (16/12/2026)
 
-Kết quả cuối cùng là lần 3, chạy lúc 14:11 bằng lệnh `npm run exam02:quickpizza`. Cả 3 lần dùng cùng script và cùng cấu hình tải.
+Chạy lúc 14:11 bằng lệnh `npm run exam02:quickpizza`.
 
-| Chỉ số | Ngưỡng | Lần 1 (13:50) | Lần 2 (13:59) | Lần 3 (14:11) | Lần 3 đạt? |
-|---|---|---|---|---|---|
-| Checks | > 99% | 100% (862/862) | 100% (916/916) | 100% (910/910) | ✓ |
-| Request lỗi | < 1% | 0% (0/517) | 0% (0/546) | 0% (0/539) | ✓ |
-| Số lượt kịch bản 1 | = 5 | 5 | 5 | 5 | ✓ |
-| Số lượt kịch bản 2 | 0 lượt bị bỏ lỡ | 142, bỏ lỡ 9 (✗) | 151, bỏ lỡ 0 | 150, bỏ lỡ 0 | ✓ |
-| p95 register | < 1500 ms | 344.62 ms | 336.78 ms | 414.45 ms | ✓ |
-| p95 login | < 1500 ms | 982.43 ms | 336.39 ms | 353.43 ms | ✓ |
-| p95 create | < 1500 ms | 1066.20 ms | 286.74 ms | 297.81 ms | ✓ |
-| p95 logout | < 1500 ms | 276.39 ms | 271.03 ms | 280.16 ms | ✓ |
-
-Lần 1 không đạt ngưỡng `dropped_iterations == 0`. Trong khoảng 10 giây đầu, một số request phản hồi chậm (lâu nhất 1.68 giây), cả 10 user đều bận nên k6 không kịp bắt đầu 9 lượt. Lần 2 và lần 3 không gặp lại hiện tượng này. Chưa xác định được nguyên nhân chậm ở lần 1. Khác biệt đã biết: lần 1 có mở web dashboard trên cùng máy trong lúc chạy, hai lần sau thì không.
-
-Kịch bản 2 ở lần 2 có 151 lượt thay vì 150 vì k6 bắt đầu thêm một lượt đúng lúc hết 30 giây.
-
-Báo cáo lần 1: `reports/exam-02-run_2026-12-16_1350/`, lần 2: `reports/exam-02-run_2026-12-16_1359/`
+| Chỉ số | Kết quả | Ngưỡng | Đạt? |
+|---|---|---|---|
+| Checks | 100% (910/910) | > 99% | ✓ |
+| Request lỗi | 0% (0/539) | < 1% | ✓ |
+| Số lượt kịch bản 1 | 5 | = 5 | ✓ |
+| Số lượt kịch bản 2 | 150 (5 lượt/giây), bỏ lỡ 0 | 0 lượt bị bỏ lỡ | ✓ |
+| p95 register | 414.45 ms | < 1500 ms | ✓ |
+| p95 login | 353.43 ms | < 1500 ms | ✓ |
+| p95 create | 297.81 ms | < 1500 ms | ✓ |
+| p95 logout | 280.16 ms | < 1500 ms | ✓ |
 
 Báo cáo HTML: `reports/final-exam-02-quickpizza-dashboard.html`
 

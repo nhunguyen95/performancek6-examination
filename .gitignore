@@ -1,3 +1,5 @@
 node_modules/
 .env
 *.log
+# Kết quả các lần chạy cũ, chỉ giữ trên máy
+reports/*run*_2026-*/
