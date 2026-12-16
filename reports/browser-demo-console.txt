@@ -1,4 +1,8 @@
 
+> performance-k6@1.0.0 nop:browser
+> set K6_BROWSER_HEADLESS=false&& k6 run -e ENV=local tests/final-exam-01-nopcommerce/browser-demo.test.js
+
+
          /\      Grafana   /‾‾/  
     /\  /  \     |\  __   /  /   
    /  \/    \    | |/ /  /   ‾‾\ 
@@ -7,7 +11,7 @@
 
 
      execution: local
-        script: tests/nopcommerce/browser-demo.test.js
+        script: tests/final-exam-01-nopcommerce/browser-demo.test.js
         output: -
 
      scenarios: (100.00%) 1 scenario, 1 max VUs, 5m30s max duration (incl. graceful stop):
@@ -119,14 +123,11 @@ ui_demo   [   0% ] 1 VUs  0m34.0s/5m0s  0/1 iters, 1 per VU
 running (0m35.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
 ui_demo   [   0% ] 1 VUs  0m35.0s/5m0s  0/1 iters, 1 per VU
 
-running (0m36.0s), 1/1 VUs, 0 complete and 0 interrupted iterations
-ui_demo   [   0% ] 1 VUs  0m36.0s/5m0s  0/1 iters, 1 per VU
-
 
   █ THRESHOLDS 
 
     browser_web_vital_lcp
-    ✓ 'p(75)<2500' p(75)=348ms
+    ✓ 'p(75)<2500' p(75)=192ms
 
     checks
     ✓ 'rate==1.0' rate=100.00%
@@ -134,7 +135,7 @@ ui_demo   [   0% ] 1 VUs  0m36.0s/5m0s  0/1 iters, 1 per VU
 
   █ TOTAL RESULTS 
 
-    checks_total.......: 7       0.19144/s
+    checks_total.......: 7       0.195583/s
     checks_succeeded...: 100.00% 7 out of 7
     checks_failed......: 0.00%   0 out of 7
 
@@ -147,8 +148,8 @@ ui_demo   [   0% ] 1 VUs  0m36.0s/5m0s  0/1 iters, 1 per VU
     ✓ UI-LOG logged out
 
     EXECUTION
-    iteration_duration..........: avg=35.29s   min=35.29s med=35.29s   max=35.29s   p(90)=35.29s   p(95)=35.29s  
-    iterations..................: 1      0.027349/s
+    iteration_duration..........: avg=34.68s   min=34.68s med=34.68s  max=34.68s   p(90)=34.68s   p(95)=34.68s  
+    iterations..................: 1      0.02794/s
     vus.........................: 1      min=1        max=1
     vus_max.....................: 1      min=1        max=1
 
@@ -158,19 +159,19 @@ ui_demo   [   0% ] 1 VUs  0m36.0s/5m0s  0/1 iters, 1 per VU
 
     BROWSER
     browser_data_received.......: 1.2 MB 34 kB/s
-    browser_data_sent...........: 90 kB  2.5 kB/s
-    browser_http_req_duration...: avg=179.04ms min=12µs   med=754.5µs  max=5.06s    p(90)=159.92ms p(95)=1.09s   
-    browser_http_req_failed.....: 0.00%  0 out of 164
+    browser_data_sent...........: 93 kB  2.6 kB/s
+    browser_http_req_duration...: avg=131.73ms min=8.99µs med=150µs   max=6.53s    p(90)=104.01ms p(95)=917.26ms
+    browser_http_req_failed.....: 0.00%  0 out of 171
 
     WEB_VITALS
-    browser_web_vital_cls.......: avg=0.015314 min=0      med=0        max=0.137822 p(90)=0.027564 p(95)=0.082693
-    browser_web_vital_fcp.......: avg=275.55ms min=88ms   med=192ms    max=628ms    p(90)=439.2ms  p(95)=533.59ms
-    browser_web_vital_inp.......: avg=14.85ms  min=0s     med=16ms     max=48ms     p(90)=28.8ms   p(95)=38.39ms 
-    browser_web_vital_lcp.......: avg=279.11ms min=88ms   med=192ms    max=628ms    p(90)=464.8ms  p(95)=546.39ms
-    browser_web_vital_ttfb......: avg=141.02ms min=29.9ms med=130.69ms max=361.5ms  p(90)=209.5ms  p(95)=285.49ms
+    browser_web_vital_cls.......: avg=0.038476 min=0      med=0       max=0.206691 p(90)=0.152337 p(95)=0.179514
+    browser_web_vital_fcp.......: avg=174.66ms min=76ms   med=168ms   max=260ms    p(90)=228ms    p(95)=244ms   
+    browser_web_vital_inp.......: avg=17.14ms  min=8ms    med=16ms    max=32ms     p(90)=27.2ms   p(95)=29.59ms 
+    browser_web_vital_lcp.......: avg=178.66ms min=76ms   med=168ms   max=276ms    p(90)=247.2ms  p(95)=261.59ms
+    browser_web_vital_ttfb......: avg=92.22ms  min=29.9ms med=92.69ms max=121ms    p(90)=116.44ms p(95)=118.72ms
 
 
 
 
-running (0m36.6s), 0/1 VUs, 1 complete and 0 interrupted iterations
-ui_demo ✓ [ 100% ] 1 VUs  0m36.6s/5m0s  1/1 iters, 1 per VU
+running (0m35.8s), 0/1 VUs, 1 complete and 0 interrupted iterations
+ui_demo ✓ [ 100% ] 1 VUs  0m35.8s/5m0s  1/1 iters, 1 per VU
